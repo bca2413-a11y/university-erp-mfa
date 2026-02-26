@@ -2,8 +2,8 @@ import smtplib
 from email.mime.text import MIMEText
 
 def send_alert_email(to_email):
-    sender = "your_email@gmail.com"
-    password = "your_app_password"
+    sender = "bca2413@rajagiri.edu"
+    password = "hcrbqsfudbzoxda"
 
     msg = MIMEText("Your ERP account has been locked due to multiple failed login attempts.")
     msg["Subject"] = "Account Locked Alert"
